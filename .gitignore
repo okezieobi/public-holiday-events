@@ -1,0 +1,64 @@
+# ----------------------------------------
+# Go Build Artifacts
+# ----------------------------------------
+# Compiled binary files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build cache & intermediate files
+*.o
+*.a
+*.lo
+*.la
+*.obj
+*.gch
+*.swp
+*.swo
+
+# Go coverage files
+*.cover
+*.coverprofile
+coverage.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# ----------------------------------------
+# Dependency & Vendor
+# ----------------------------------------
+# Vendor directory (if you vendor dependencies)
+vendor/
+
+# Go modules cache (should never be committed)
+pkg/
+
+# ----------------------------------------
+# IDE & Editor Specific
+# ----------------------------------------
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains (GoLand, IntelliJ)
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.vim
+
+# Emacs
+*~
+\#*\
